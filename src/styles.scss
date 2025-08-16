@@ -1,1 +1,9 @@
 /* You can add global styles to this file, and also import other style files */
+@import url("https://fonts.google.com/share?selection.family=Libre+Baskerville:ital,wght@0,400;0,700;1,400|Roboto+Flex:opsz,wght@8..144,100..1000");
+@import "tailwindcss";
+
+@theme {
+    --font-roboto-flex: "Roboto Flex", sans-serif;
+    --font-libre-baskerville: "Libre Baskerville", serif;
+}
+
